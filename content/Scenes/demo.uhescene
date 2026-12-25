@@ -1,0 +1,2818 @@
+{
+  "version": 1,
+  "name": "Ночной город",
+  "entities": [
+    {
+      "id": 1,
+      "name": "Camera",
+      "active": true,
+      "transform": {
+        "position": [
+          0.8,
+          3.4,
+          13
+        ],
+        "rotation": [
+          -7.000001,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Camera",
+          "fovYDegrees": 50,
+          "near": 0.1,
+          "far": 300,
+          "projection": "perspective",
+          "orthoHeight": 10,
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Sun",
+      "active": true,
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          -20.000002,
+          42.000004,
+          9.0856685E-07
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Light",
+          "lightType": "directional",
+          "color": [
+            1,
+            0.56,
+            0.3
+          ],
+          "intensity": 2.6,
+          "range": 12,
+          "castShadows": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Ground",
+      "active": true,
+      "transform": {
+        "position": [
+          0,
+          -0.05,
+          -15
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          80,
+          0.1,
+          140
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.035,
+            0.038,
+            0.045,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0.05,
+          "roughness": 0.55,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "SidewalkL",
+      "active": true,
+      "transform": {
+        "position": [
+          -7.25,
+          0.07,
+          -15
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          4.5,
+          0.14,
+          140
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.14,
+            0.145,
+            0.16,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.85,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "SidewalkR",
+      "active": true,
+      "transform": {
+        "position": [
+          7.25,
+          0.07,
+          -15
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          4.5,
+          0.14,
+          140
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.14,
+            0.145,
+            0.16,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.85,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "CurbL",
+      "active": true,
+      "transform": {
+        "position": [
+          -5.03,
+          0.08,
+          -15
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.08,
+          0.17,
+          140
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.24,
+            0.24,
+            0.26,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.8,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "CurbR",
+      "active": true,
+      "transform": {
+        "position": [
+          5.03,
+          0.08,
+          -15
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.08,
+          0.17,
+          140
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.24,
+            0.24,
+            0.26,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.8,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "LaneMark_0",
+      "active": true,
+      "transform": {
+        "position": [
+          0,
+          0.006,
+          -62
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.16,
+          0.012,
+          3.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.72,
+            0.56,
+            0.16,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.35
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "LaneMark_1",
+      "active": true,
+      "transform": {
+        "position": [
+          0,
+          0.006,
+          -54
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.16,
+          0.012,
+          3.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.72,
+            0.56,
+            0.16,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.35
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "LaneMark_2",
+      "active": true,
+      "transform": {
+        "position": [
+          0,
+          0.006,
+          -46
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.16,
+          0.012,
+          3.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.72,
+            0.56,
+            0.16,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.35
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "LaneMark_3",
+      "active": true,
+      "transform": {
+        "position": [
+          0,
+          0.006,
+          -38
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.16,
+          0.012,
+          3.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.72,
+            0.56,
+            0.16,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.35
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "LaneMark_4",
+      "active": true,
+      "transform": {
+        "position": [
+          0,
+          0.006,
+          -30
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.16,
+          0.012,
+          3.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.72,
+            0.56,
+            0.16,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.35
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "LaneMark_5",
+      "active": true,
+      "transform": {
+        "position": [
+          0,
+          0.006,
+          -22
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.16,
+          0.012,
+          3.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.72,
+            0.56,
+            0.16,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.35
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "LaneMark_6",
+      "active": true,
+      "transform": {
+        "position": [
+          0,
+          0.006,
+          -14
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.16,
+          0.012,
+          3.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.72,
+            0.56,
+            0.16,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.35
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "LaneMark_7",
+      "active": true,
+      "transform": {
+        "position": [
+          0,
+          0.006,
+          -6
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.16,
+          0.012,
+          3.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.72,
+            0.56,
+            0.16,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.35
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "LaneMark_8",
+      "active": true,
+      "transform": {
+        "position": [
+          0,
+          0.006,
+          2
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.16,
+          0.012,
+          3.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.72,
+            0.56,
+            0.16,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.35
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "LaneMark_9",
+      "active": true,
+      "transform": {
+        "position": [
+          0,
+          0.006,
+          10
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.16,
+          0.012,
+          3.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.72,
+            0.56,
+            0.16,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.35
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "LaneMark_10",
+      "active": true,
+      "transform": {
+        "position": [
+          0,
+          0.006,
+          18
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.16,
+          0.012,
+          3.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.72,
+            0.56,
+            0.16,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.35
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "LaneMark_11",
+      "active": true,
+      "transform": {
+        "position": [
+          0,
+          0.006,
+          26
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.16,
+          0.012,
+          3.2
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.72,
+            0.56,
+            0.16,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.35
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Crosswalk_0",
+      "active": true,
+      "transform": {
+        "position": [
+          -3.75,
+          0.006,
+          0.2
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.55,
+          0.012,
+          2.8
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.55,
+            0.57,
+            0.6,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.12
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Crosswalk_1",
+      "active": true,
+      "transform": {
+        "position": [
+          -2.25,
+          0.006,
+          0.2
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.55,
+          0.012,
+          2.8
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.55,
+            0.57,
+            0.6,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.12
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Crosswalk_2",
+      "active": true,
+      "transform": {
+        "position": [
+          -0.75,
+          0.006,
+          0.2
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.55,
+          0.012,
+          2.8
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.55,
+            0.57,
+            0.6,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.12
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Crosswalk_3",
+      "active": true,
+      "transform": {
+        "position": [
+          0.75,
+          0.006,
+          0.2
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.55,
+          0.012,
+          2.8
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.55,
+            0.57,
+            0.6,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.12
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Crosswalk_4",
+      "active": true,
+      "transform": {
+        "position": [
+          2.25,
+          0.006,
+          0.2
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.55,
+          0.012,
+          2.8
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.55,
+            0.57,
+            0.6,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.12
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Crosswalk_5",
+      "active": true,
+      "transform": {
+        "position": [
+          3.75,
+          0.006,
+          0.2
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.55,
+          0.012,
+          2.8
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:cube",
+          "visible": true,
+          "castShadow": false,
+          "useTint": true,
+          "tint": [
+            0.55,
+            0.57,
+            0.6,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0,
+          "roughness": 0.6,
+          "emissionBoost": 0.12
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Building_L_0",
+      "active": true,
+      "transform": {
+        "position": [
+          -12.7,
+          0,
+          -40
+        ],
+        "rotation": [
+          -0,
+          90.00001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/building_b.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Building_L_1",
+      "active": true,
+      "transform": {
+        "position": [
+          -13.2,
+          0,
+          -25
+        ],
+        "rotation": [
+          -0,
+          90.00001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/building_c.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Building_L_2",
+      "active": true,
+      "transform": {
+        "position": [
+          -12.7,
+          0,
+          -11
+        ],
+        "rotation": [
+          -0,
+          90.00001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/building_a.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Building_L_3",
+      "active": true,
+      "transform": {
+        "position": [
+          -12.7,
+          0,
+          3
+        ],
+        "rotation": [
+          -0,
+          90.00001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/building_b.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Building_L_4",
+      "active": true,
+      "transform": {
+        "position": [
+          -12.7,
+          0,
+          16
+        ],
+        "rotation": [
+          -0,
+          90.00001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/building_a.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Building_R_5",
+      "active": true,
+      "transform": {
+        "position": [
+          12.7,
+          0,
+          -43
+        ],
+        "rotation": [
+          0,
+          -90.00001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/building_a.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Building_R_6",
+      "active": true,
+      "transform": {
+        "position": [
+          12.7,
+          0,
+          -30
+        ],
+        "rotation": [
+          0,
+          -90.00001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/building_b.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Building_R_7",
+      "active": true,
+      "transform": {
+        "position": [
+          13.2,
+          0,
+          -17
+        ],
+        "rotation": [
+          0,
+          -90.00001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/building_c.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Building_R_8",
+      "active": true,
+      "transform": {
+        "position": [
+          12.7,
+          0,
+          -3
+        ],
+        "rotation": [
+          0,
+          -90.00001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/building_a.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Building_R_9",
+      "active": true,
+      "transform": {
+        "position": [
+          12.7,
+          0,
+          11
+        ],
+        "rotation": [
+          0,
+          -90.00001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/building_b.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Building_R_10",
+      "active": true,
+      "transform": {
+        "position": [
+          13.2,
+          0,
+          22
+        ],
+        "rotation": [
+          0,
+          -90.00001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/building_c.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Lamp_L_0",
+      "active": true,
+      "transform": {
+        "position": [
+          -5.9,
+          0.14,
+          -39
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/lamp.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Lamp_R_0",
+      "active": true,
+      "transform": {
+        "position": [
+          5.9,
+          0.14,
+          -39
+        ],
+        "rotation": [
+          -0,
+          -179.99998,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/lamp.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Lamp_L_1",
+      "active": true,
+      "transform": {
+        "position": [
+          -5.9,
+          0.14,
+          -27
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/lamp.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Lamp_R_1",
+      "active": true,
+      "transform": {
+        "position": [
+          5.9,
+          0.14,
+          -27
+        ],
+        "rotation": [
+          -0,
+          -179.99998,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/lamp.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Lamp_L_2",
+      "active": true,
+      "transform": {
+        "position": [
+          -5.9,
+          0.14,
+          -15
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/lamp.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Lamp_R_2",
+      "active": true,
+      "transform": {
+        "position": [
+          5.9,
+          0.14,
+          -15
+        ],
+        "rotation": [
+          -0,
+          -179.99998,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/lamp.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "LampLight_L_1",
+      "active": true,
+      "transform": {
+        "position": [
+          -5.06,
+          4.25,
+          -15
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Light",
+          "lightType": "point",
+          "color": [
+            1,
+            0.66,
+            0.34
+          ],
+          "intensity": 7,
+          "range": 17,
+          "castShadows": false
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "LampLight_R_1",
+      "active": true,
+      "transform": {
+        "position": [
+          5.06,
+          4.25,
+          -15
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Light",
+          "lightType": "point",
+          "color": [
+            1,
+            0.66,
+            0.34
+          ],
+          "intensity": 7,
+          "range": 17,
+          "castShadows": false
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Lamp_L_3",
+      "active": true,
+      "transform": {
+        "position": [
+          -5.9,
+          0.14,
+          -3
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/lamp.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Lamp_R_3",
+      "active": true,
+      "transform": {
+        "position": [
+          5.9,
+          0.14,
+          -3
+        ],
+        "rotation": [
+          -0,
+          -179.99998,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/lamp.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "LampLight_L_2",
+      "active": true,
+      "transform": {
+        "position": [
+          -5.06,
+          4.25,
+          -3
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Light",
+          "lightType": "point",
+          "color": [
+            1,
+            0.66,
+            0.34
+          ],
+          "intensity": 7,
+          "range": 17,
+          "castShadows": false
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "name": "LampLight_R_2",
+      "active": true,
+      "transform": {
+        "position": [
+          5.06,
+          4.25,
+          -3
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Light",
+          "lightType": "point",
+          "color": [
+            1,
+            0.66,
+            0.34
+          ],
+          "intensity": 7,
+          "range": 17,
+          "castShadows": false
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Lamp_L_4",
+      "active": true,
+      "transform": {
+        "position": [
+          -5.9,
+          0.14,
+          9
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/lamp.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Lamp_R_4",
+      "active": true,
+      "transform": {
+        "position": [
+          5.9,
+          0.14,
+          9
+        ],
+        "rotation": [
+          -0,
+          -179.99998,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/lamp.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "name": "LampLight_L_3",
+      "active": true,
+      "transform": {
+        "position": [
+          -5.06,
+          4.25,
+          9
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Light",
+          "lightType": "point",
+          "color": [
+            1,
+            0.66,
+            0.34
+          ],
+          "intensity": 7,
+          "range": 17,
+          "castShadows": false
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "name": "LampLight_R_3",
+      "active": true,
+      "transform": {
+        "position": [
+          5.06,
+          4.25,
+          9
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Light",
+          "lightType": "point",
+          "color": [
+            1,
+            0.66,
+            0.34
+          ],
+          "intensity": 7,
+          "range": 17,
+          "castShadows": false
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Lamp_L_5",
+      "active": true,
+      "transform": {
+        "position": [
+          -5.9,
+          0.14,
+          21
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/lamp.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Lamp_R_5",
+      "active": true,
+      "transform": {
+        "position": [
+          5.9,
+          0.14,
+          21
+        ],
+        "rotation": [
+          -0,
+          -179.99998,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/lamp.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Hero",
+      "active": true,
+      "transform": {
+        "position": [
+          2.6,
+          0,
+          3.2
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/hero.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        },
+        {
+          "type": "Animator",
+          "clip": "Idle",
+          "time": 0,
+          "speed": 1,
+          "loop": true,
+          "playing": true
+        },
+        {
+          "type": "Script",
+          "script": "Hero"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Crate_A",
+      "active": true,
+      "transform": {
+        "position": [
+          -3.3,
+          0.5,
+          2.2
+        ],
+        "rotation": [
+          -0,
+          12,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/crate.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        },
+        {
+          "type": "RigidBody",
+          "shape": "box",
+          "radius": 0.5,
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mass": 1,
+          "restitution": 0.45,
+          "friction": 0.25,
+          "isStatic": true,
+          "useGravity": true
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Crate_B",
+      "active": true,
+      "transform": {
+        "position": [
+          -3.3,
+          1.5,
+          2.2
+        ],
+        "rotation": [
+          0,
+          -8,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/crate.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        },
+        {
+          "type": "RigidBody",
+          "shape": "box",
+          "radius": 0.5,
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mass": 1,
+          "restitution": 0.45,
+          "friction": 0.25,
+          "isStatic": true,
+          "useGravity": true
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Crate_C",
+      "active": true,
+      "transform": {
+        "position": [
+          -2.15,
+          0.5,
+          1.55
+        ],
+        "rotation": [
+          -0,
+          28,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/crate.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        },
+        {
+          "type": "RigidBody",
+          "shape": "box",
+          "radius": 0.5,
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mass": 1,
+          "restitution": 0.45,
+          "friction": 0.25,
+          "isStatic": true,
+          "useGravity": true
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Car",
+      "active": true,
+      "transform": {
+        "position": [
+          3.9,
+          0.75,
+          -1.8
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "Models/car.glb",
+          "visible": true,
+          "castShadow": true,
+          "useTint": false,
+          "tint": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": false,
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "emissionBoost": 0
+        },
+        {
+          "type": "RigidBody",
+          "shape": "box",
+          "radius": 0.5,
+          "halfExtents": [
+            1,
+            0.78,
+            2.25
+          ],
+          "mass": 1,
+          "restitution": 0.45,
+          "friction": 0.25,
+          "isStatic": true,
+          "useGravity": true
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Orb_Cyan1",
+      "active": true,
+      "transform": {
+        "position": [
+          -2.4,
+          2.2,
+          -1.2
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.9,
+          0.9,
+          0.9
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:sphere",
+          "visible": true,
+          "castShadow": true,
+          "useTint": true,
+          "tint": [
+            0.08,
+            0.8,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0.25,
+          "roughness": 0.22,
+          "emissionBoost": 5
+        },
+        {
+          "type": "RigidBody",
+          "shape": "sphere",
+          "radius": 0.45,
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mass": 1,
+          "restitution": 0.72,
+          "friction": 0.25,
+          "isStatic": false,
+          "useGravity": true
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Orb_Cyan2",
+      "active": true,
+      "transform": {
+        "position": [
+          1.6,
+          3.4,
+          -3.6
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.9,
+          0.9,
+          0.9
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:sphere",
+          "visible": true,
+          "castShadow": true,
+          "useTint": true,
+          "tint": [
+            0.08,
+            0.8,
+            1,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0.25,
+          "roughness": 0.22,
+          "emissionBoost": 5
+        },
+        {
+          "type": "RigidBody",
+          "shape": "sphere",
+          "radius": 0.45,
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mass": 1,
+          "restitution": 0.72,
+          "friction": 0.25,
+          "isStatic": false,
+          "useGravity": true
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Orb_Magenta1",
+      "active": true,
+      "transform": {
+        "position": [
+          2.4,
+          2.6,
+          -5.2
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.9,
+          0.9,
+          0.9
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:sphere",
+          "visible": true,
+          "castShadow": true,
+          "useTint": true,
+          "tint": [
+            1,
+            0.16,
+            0.7,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0.25,
+          "roughness": 0.22,
+          "emissionBoost": 5
+        },
+        {
+          "type": "RigidBody",
+          "shape": "sphere",
+          "radius": 0.45,
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mass": 1,
+          "restitution": 0.72,
+          "friction": 0.25,
+          "isStatic": false,
+          "useGravity": true
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Orb_Magenta2",
+      "active": true,
+      "transform": {
+        "position": [
+          -0.9,
+          4.2,
+          -6.2
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.9,
+          0.9,
+          0.9
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:sphere",
+          "visible": true,
+          "castShadow": true,
+          "useTint": true,
+          "tint": [
+            1,
+            0.16,
+            0.7,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0.25,
+          "roughness": 0.22,
+          "emissionBoost": 5
+        },
+        {
+          "type": "RigidBody",
+          "shape": "sphere",
+          "radius": 0.45,
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mass": 1,
+          "restitution": 0.72,
+          "friction": 0.25,
+          "isStatic": false,
+          "useGravity": true
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Orb_Amber1",
+      "active": true,
+      "transform": {
+        "position": [
+          3.4,
+          1.6,
+          0
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.9,
+          0.9,
+          0.9
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:sphere",
+          "visible": true,
+          "castShadow": true,
+          "useTint": true,
+          "tint": [
+            1,
+            0.55,
+            0.12,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0.25,
+          "roughness": 0.22,
+          "emissionBoost": 4
+        },
+        {
+          "type": "RigidBody",
+          "shape": "sphere",
+          "radius": 0.45,
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mass": 1,
+          "restitution": 0.72,
+          "friction": 0.25,
+          "isStatic": false,
+          "useGravity": true
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Orb_Amber2",
+      "active": true,
+      "transform": {
+        "position": [
+          0.3,
+          4.8,
+          -8.1
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          0.9,
+          0.9,
+          0.9
+        ]
+      },
+      "components": [
+        {
+          "type": "MeshRenderer",
+          "mesh": "primitive:sphere",
+          "visible": true,
+          "castShadow": true,
+          "useTint": true,
+          "tint": [
+            1,
+            0.55,
+            0.12,
+            1
+          ],
+          "overrideMetallicRoughness": true,
+          "metallic": 0.25,
+          "roughness": 0.22,
+          "emissionBoost": 4
+        },
+        {
+          "type": "RigidBody",
+          "shape": "sphere",
+          "radius": 0.45,
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "mass": 1,
+          "restitution": 0.72,
+          "friction": 0.25,
+          "isStatic": false,
+          "useGravity": true
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Director",
+      "active": true,
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          -0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": [
+        {
+          "type": "Script",
+          "script": "Director"
+        }
+      ]
+    }
+  ]
+}

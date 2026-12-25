@@ -1,0 +1,13 @@
+script Hero
+
+on start() {
+    log("Герой: на позиции, готов к патрулю")
+}
+
+on event(name: string) {
+    log("Герой: получено событие - " + name)
+}
+
+on cutscene_finished(name: string) {
+    log("Герой: катсцена завершена - " + name)
+}

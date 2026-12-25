@@ -1,0 +1,83 @@
+{
+  "name": "intro",
+  "duration": 999,
+  "tracks": [
+    {
+      "type": "camera",
+      "camera": "Camera",
+      "keys": [
+        { "time": 0.0, "position": [0.0, 9.5, 19.0], "target": [0.4, 2.2, 1.0], "fov": 52, "easing": "linear" },
+        { "time": 3.2, "position": [-3.4, 5.0, 14.0], "target": [1.2, 1.6, 2.5], "fov": 48, "easing": "easeInOut" },
+        { "time": 6.0, "position": [1.0, 2.1, 8.8], "target": [2.6, 1.45, 3.2], "fov": 46, "easing": "easeInOut" },
+        { "time": 9.5, "position": [0.8, 3.4, 13.0], "target": [0.8, 2.18, 3.07], "fov": 50, "easing": "easeInOut" }
+      ]
+    },
+    {
+      "type": "transform",
+      "entity": "Hero",
+      "keys": [
+        { "time": 0.0, "position": [2.6, 0.0, 3.2], "rotation": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0], "easing": "linear" },
+        { "time": 6.0, "position": [2.6, 0.0, 3.2], "rotation": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0], "easing": "linear" },
+        { "time": 6.35, "position": [2.6, 0.40, 3.2], "rotation": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0], "easing": "outQuad" },
+        { "time": 6.7, "position": [2.6, 0.65, 3.2], "rotation": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0], "easing": "outCubic" },
+        { "time": 7.2, "position": [2.6, 0.0, 3.2], "rotation": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0], "easing": "inQuad" },
+        { "time": 9.5, "position": [2.6, 0.0, 3.2], "rotation": [0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0], "easing": "linear" }
+      ]
+    },
+    {
+      "type": "animation",
+      "entity": "Hero",
+      "keys": [
+        { "time": 0.0, "clip": "Idle", "speed": 1.0, "loop": true, "playing": true },
+        { "time": 7.3, "clip": "Wave", "speed": 1.0, "loop": true, "playing": true },
+        { "time": 9.0, "clip": "Idle", "speed": 1.0, "loop": true, "playing": true }
+      ]
+    },
+    {
+      "type": "event",
+      "event": "message",
+      "time": 0.0,
+      "text": "Ночной город — демо-сцена Urban Hunter Engine",
+      "duration": 3.6
+    },
+    {
+      "type": "event",
+      "event": "sound",
+      "time": 1.0,
+      "name": "whoosh"
+    },
+    {
+      "type": "event",
+      "event": "sound",
+      "time": 6.0,
+      "name": "whoosh"
+    },
+    {
+      "type": "event",
+      "event": "camera_shake",
+      "time": 7.2,
+      "intensity": 0.09,
+      "duration": 0.45
+    },
+    {
+      "type": "event",
+      "event": "sound",
+      "time": 7.2,
+      "name": "thud"
+    },
+    {
+      "type": "event",
+      "event": "script_event",
+      "time": 7.3,
+      "name": "wave"
+    },
+    {
+      "type": "postfx",
+      "keys": [
+        { "time": 0.0, "exposure": 0.30, "fade": 1.0, "bloom": 0.2, "easing": "linear" },
+        { "time": 1.8, "exposure": 1.05, "fade": 0.0, "bloom": 0.45, "easing": "outCubic" },
+        { "time": 9.5, "exposure": 1.05, "fade": 0.0, "bloom": 0.45, "vignette": 0.32, "saturation": 1.05, "contrast": 1.02, "easing": "linear" }
+      ]
+    }
+  ]
+}

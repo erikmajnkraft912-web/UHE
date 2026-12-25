@@ -1,0 +1,58 @@
+{
+  "name": "finale",
+  "duration": 6.4,
+  "tracks": [
+    {
+      "type": "camera",
+      "camera": "Camera",
+      "keys": [
+        { "time": 0.0, "position": [0.8, 3.4, 13.0], "target": [0.8, 2.18, 3.07], "fov": 50, "easing": "linear" },
+        { "time": 2.0, "position": [-2.2, 4.6, 9.0], "target": [0.5, 1.6, -3.2], "fov": 54, "easing": "easeInOut" },
+        { "time": 4.4, "position": [3.6, 2.6, 9.4], "target": [0.2, 1.4, -3.4], "fov": 52, "easing": "easeInOut" },
+        { "time": 6.4, "position": [0.8, 3.4, 13.0], "target": [0.8, 2.18, 3.07], "fov": 50, "easing": "easeInOut" }
+      ]
+    },
+    {
+      "type": "event",
+      "event": "script_event",
+      "time": 1.0,
+      "name": "finale_blast"
+    },
+    {
+      "type": "event",
+      "event": "camera_shake",
+      "time": 1.0,
+      "intensity": 0.35,
+      "duration": 1.3
+    },
+    {
+      "type": "event",
+      "event": "sound",
+      "time": 1.0,
+      "name": "boom"
+    },
+    {
+      "type": "event",
+      "event": "message",
+      "time": 2.6,
+      "text": "Энергия вырвалась на улицы!",
+      "duration": 2.4
+    },
+    {
+      "type": "event",
+      "event": "sound",
+      "time": 5.2,
+      "name": "whoosh"
+    },
+    {
+      "type": "postfx",
+      "keys": [
+        { "time": 0.0, "exposure": 1.05, "bloom": 0.45, "vignette": 0.32, "easing": "linear" },
+        { "time": 1.0, "exposure": 1.32, "bloom": 0.9, "vignette": 0.42, "easing": "outCubic" },
+        { "time": 2.4, "exposure": 1.14, "bloom": 0.64, "vignette": 0.35, "easing": "outCubic" },
+        { "time": 4.0, "exposure": 1.05, "bloom": 0.45, "vignette": 0.32, "saturation": 1.05, "contrast": 1.02, "fade": 0.0, "easing": "inOutSine" },
+        { "time": 6.4, "exposure": 1.05, "bloom": 0.45, "vignette": 0.32, "fade": 0.0, "easing": "linear" }
+      ]
+    }
+  ]
+}

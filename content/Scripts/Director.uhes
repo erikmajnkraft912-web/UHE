@@ -1,0 +1,40 @@
+script Director
+
+on start() {
+    log("Режиссёр: запуск демо-сцены")
+    await wait(1.2)
+    await play_cutscene("intro")
+    await wait(1.0)
+    await play_cutscene("finale")
+    log("Режиссёр: сценарий завершён, наблюдаем за городом")
+}
+
+on update(dt: float) {
+    let period = 9.0
+    let first = 22.0
+    let t = scene.time
+    if t > first {
+        let cycle = floor((t - first) / period)
+        let previous = floor((t - dt - first) / period)
+        if cycle > previous {
+            let affected = explode(vec3(0.5, 1.2, -3.5), 11.0, 8.5)
+            camera_shake(0.18, 0.6)
+            play_sound("boom")
+            log("Режиссёр: периодический энергетический выброс, затронуто тел: " + str(affected))
+        }
+    }
+}
+
+on event(name: string) {
+    if name == "wave" {
+        log("Режиссёр: герой машет рукой")
+    }
+    if name == "finale_blast" {
+        let affected = explode(vec3(0.5, 1.2, -3.5), 11.0, 8.5)
+        log("Режиссёр: финальный выброс, затронуто тел: " + str(affected))
+    }
+}
+
+on cutscene_finished(name: string) {
+    log("Режиссёр: катсцена завершена - " + name)
+}

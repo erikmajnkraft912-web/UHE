@@ -1,0 +1,11 @@
+C:\Users\user\Desktop\UHE\src\UHE.Core\bin\Debug\net8.0\UHE.Core.deps.json
+C:\Users\user\Desktop\UHE\src\UHE.Core\bin\Debug\net8.0\UHE.Core.dll
+C:\Users\user\Desktop\UHE\src\UHE.Core\bin\Debug\net8.0\UHE.Core.pdb
+C:\Users\user\Desktop\UHE\src\UHE.Core\obj\Debug\net8.0\UHE.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\UHE\src\UHE.Core\obj\Debug\net8.0\UHE.Core.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\UHE\src\UHE.Core\obj\Debug\net8.0\UHE.Core.AssemblyInfo.cs
+C:\Users\user\Desktop\UHE\src\UHE.Core\obj\Debug\net8.0\UHE.Core.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\UHE\src\UHE.Core\obj\Debug\net8.0\UHE.Core.dll
+C:\Users\user\Desktop\UHE\src\UHE.Core\obj\Debug\net8.0\refint\UHE.Core.dll
+C:\Users\user\Desktop\UHE\src\UHE.Core\obj\Debug\net8.0\UHE.Core.pdb
+C:\Users\user\Desktop\UHE\src\UHE.Core\obj\Debug\net8.0\ref\UHE.Core.dll
